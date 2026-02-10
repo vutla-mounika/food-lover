@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <meta charset="UTF-8">
+  <title>Food Lover</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- TOP INFO BAR -->
+<div class="top-bar">
+  <div class="container d-flex justify-content-between">
+    <div class="top-left">
+      <span><i class="fa-regular fa-clock"></i> Open hour - 10 am - 11 pm</span>
+      <span><i class="fa-solid fa-phone"></i> +00 123 456 789</span>
+      <span><i class="fa-solid fa-envelope"></i> support@example.com</span>
+    </div>
+    <div class="top-right">
+      <i class="fab fa-facebook-f"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-twitter"></i>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="main-nav">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="logo">Food Lover</div>
+    <ul class="nav-menu">
+      <li>HOME</li>
+      <li>ABOUT US</li>
+      <li>MENU</li>
+      <li>RESERVATION</li>
+      <li>BLOG</li>
+      <li>CONTACT US</li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-content">
+      <h1>
+        Taste the flavours of <br>
+        <span>SOUTH INDIA</span>
+      </h1>
+      <p>
+        Order from a weekly menu of tasty meals at the click of a button.
+        Say goodbye to meal planning and grocery shopping!
+      </p>
+      <div class="hero-buttons">
+        <a href="#" class="btn book-btn">Book Table</a>
+        <a href="#" class="btn menu-btn">Our Menu</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right"></div>
+
+  <img src="images/hero-dish.png" class="hero-image" alt="Food Dish">
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="about-section">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT CONTENT -->
+      <div class="col-lg-6">
+        <span class="about-tag">About</span>
+        <h2 class="about-title">FOOD LOVER</h2>
+
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vel
+          sum ullamcorper, suscipit eros quis, pellentesque sapien. Sed ventis nisl
+          a curis laoreet, at tincidunt lectus volutpat. Etiam semper ligula
+          sollicitudin ante vehicula pellentesque sapien.
+        </p>
+
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vel
+          sum ullamcorper, suscipit eros quis, pellentesque sapien. Sed ventis nisl
+          a curis laoreet, at tincidunt lectus volutpat. Etiam semper ligula
+          sollicitudin ante vehicula pellentesque sapien.
+        </p>
+
+        <a href="#" class="read-more">Read More →</a>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="col-lg-6 position-relative">
+        <div class="about-bg"></div>
+        <img src="images/about-food.jpg" class="about-img" alt="About Food">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESTAURANT MENU -->
+<section class="restaurant-menu">
+  <div class="container text-center">
+
+    <!-- TITLE -->
+    <div class="menu-title">
+      <div class="menu-icon">🍴</div>
+      <span class="menu-subtitle">Food Lover</span>
+      <h2>RESTAURANT MENU</h2>
+    </div>
+
+    <!-- FILTER BUTTONS -->
+    <div class="menu-filters">
+      <button class="filter-btn">All Dishes</button>
+      <button class="filter-btn active">Dinner</button>
+      <button class="filter-btn">Lunch</button>
+      <button class="filter-btn">Drinks</button>
+      <button class="filter-btn">Starters</button>
+    </div>
+
+    <!-- MENU ITEMS -->
+    <div class="row menu-items">
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="images/menu-1.jpg" alt="Steak">
+          <h5>Steak</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="images/menu-2.jpg" alt="Kabab">
+          <h5>Kabab</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="images/menu-3.jpg" alt="Chicken">
+          <h5>Chicken</h5>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TODAY SPECIAL DISH -->
+<section class="today-special">
+  <div class="container text-center">
+
+    <span class="special-subtitle">Deals Today</span>
+    <h2 class="special-title">TODAY SPECIAL DISH</h2>
+
+    <div class="row mt-5">
+
+      <!-- ITEM 1 -->
+      <div class="col-md-4">
+        <div class="special-item">
+          <img src="images/special-1.png" alt="Chicken Malai">
+          <h5>Chicken Malai</h5>
+          <p>
+            Lorem ipsum dolor sit amet,<br>
+            consectetur Vestibulum vel ipsum
+          </p>
+          <strong>Starts at ₹249</strong>
+        </div>
+      </div>
+
+      <!-- ITEM 2 -->
+      <div class="col-md-4">
+        <div class="special-item">
+          <img src="images/special-2.png" alt="Aloo Kofta">
+          <h5>Aloo Kofta</h5>
+          <p>
+            Lorem ipsum dolor sit amet,<br>
+            consectetur Vestibulum vel ipsum
+          </p>
+          <strong>Starts at ₹299</strong>
+        </div>
+      </div>
+
+      <!-- ITEM 3 -->
+      <div class="col-md-4">
+        <div class="special-item">
+          <img src="images/special-3.png" alt="Hakka Noodles">
+          <h5>Hakka Noodles</h5>
+          <p>
+            Lorem ipsum dolor sit amet,<br>
+            consectetur Vestibulum vel ipsum
+          </p>
+          <strong>Starts at ₹209</strong>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- SLIDER DOTS -->
+    <div class="special-dots">
+      <span></span>
+      <span class="active"></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+</section>
+
+<!-- BOOK YOUR TABLE SECTION -->
+<section class="book-table-section">
+  <div class="book-overlay">
+    <div class="container">
+      <div class="row">
+
+        <!-- LEFT FORM -->
+        <div class="col-lg-5">
+          <div class="book-form">
+            <span class="form-line"></span>
+            <h3>Book Your Table</h3>
+
+            <form>
+              <input type="text" placeholder="Name">
+              <input type="email" placeholder="Email">
+
+              <div class="date-input">
+                <input type="date">
+                <i class="fa-regular fa-calendar"></i>
+              </div>
+
+              <textarea placeholder="Comments"></textarea>
+
+              <button type="submit">Book Now!</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIAL OFFERS -->
+<section class="special-offers">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT CONTENT -->
+      <div class="col-lg-6">
+        <span class="offers-tag">From the Menu</span>
+        <h2 class="offers-title">SPECIAL OFFERS</h2>
+
+        <!-- OFFER ITEM -->
+        <div class="offer-card">
+          <img src="images/offer-fish.jpg" alt="Fish Curry">
+          <div class="offer-info">
+            <h5>Fish Curry</h5>
+            <p>Lorem ipsum dolor sit amet, consectetur Vesti ullamcorper.</p>
+          </div>
+          <div class="offer-price">
+            <span class="new">₹249</span>
+            <span class="old">₹599</span>
+          </div>
+        </div>
+
+        <!-- OFFER ITEM -->
+        <div class="offer-card">
+          <img src="images/offer-chicken.jpg" alt="Chicken Tikka">
+          <div class="offer-info">
+            <h5>Chicken Tikka</h5>
+            <p>Lorem ipsum dolor sit amet, consectetur Vesti ullamcorper.</p>
+          </div>
+          <div class="offer-price">
+            <span class="new">₹499</span>
+            <span class="old">₹999</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="col-lg-6 text-center">
+        <img
+          src="images/special-offer-college.png"
+          alt="Special Offers"
+          class="offers-collage-img"
+        >
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMER FEEDBACK -->
+<section class="customer-feedback">
+  <div class="feedback-overlay">
+    <div class="container text-center">
+
+      <span class="feedback-subtitle">Food Lover</span>
+      <h2 class="feedback-title">CUSTOMER FEEDBACK</h2>
+
+      <div class="row mt-5">
+
+        <!-- FEEDBACK CARD -->
+        <div class="col-md-4">
+          <div class="feedback-card">
+            <p>
+              Nunc ullamcorper augue nec accumsan porta. Ut lacinia
+              fugiat viverra. Ut dictum turpis in ipsum sagittis finibus.
+            </p>
+            <h6>Frinton Van</h6>
+          </div>
+          <img src="images/user1.jpg" class="feedback-user">
+        </div>
+
+        <!-- FEEDBACK CARD -->
+        <div class="col-md-4">
+          <div class="feedback-card">
+            <p>
+              Nunc ullamcorper augue nec accumsan porta. Ut lacinia
+              fugiat viverra. Ut dictum turpis in ipsum sagittis finibus.
+            </p>
+            <h6>Anna Van</h6>
+          </div>
+          <img src="images/user2.jpg" class="feedback-user">
+        </div>
+
+        <!-- FEEDBACK CARD -->
+        <div class="col-md-4">
+          <div class="feedback-card">
+            <p>
+              Nunc ullamcorper augue nec accumsan porta. Ut lacinia
+              fugiat viverra. Ut dictum turpis in ipsum sagittis finibus.
+            </p>
+            <h6>Filipe Van</h6>
+          </div>
+          <img src="images/user3.jpg" class="feedback-user">
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="stat-circle">220+</div>
+        <h5>Best Dishes</h5>
+      </div>
+      <div class="stat-box">
+        <div class="stat-circle">50+</div>
+        <h5>Awards Won</h5>
+      </div>
+      <div class="stat-box">
+        <div class="stat-circle">80+</div>
+        <h5>Our Chefs</h5>
+      </div>
+      <div class="stat-box">
+        <div class="stat-circle">200+</div>
+        <h5>Daily Customers</h5>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER SECTION -->
+<section class="newsletter-section">
+  <div class="newsletter-box">
+    <div class="newsletter-icon">
+      <i class="fa-solid fa-envelope"></i>
+    </div>
+    <h3>Subscribe to our Newsletter</h3>
+    <p>Lorem sit amet, ectetr iscinit. Vestibulum vel sum er, suscipit eros quis by lorem.</p>
+
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter your Email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+
+    <small>Your Email is safe with us. We won’t spam you.</small>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- ABOUT -->
+      <div class="footer-col">
+        <h2 class="footer-logo">Food Lover</h2>
+        <p>
+          Lorem sit amet, ectetr iscinit. Vestibulum vel sum er,
+          suscipit eros quis by lorem.
+        </p>
+        <p>
+          Sed ventis nisl a auris laoreet, at incidnt lectus volutpat. Etiam...
+        </p>
+        <a href="#" class="footer-link">Read More →</a>
+      </div>
+
+      <!-- OPENING HOURS -->
+      <div class="footer-col">
+        <h4>Opening Hours</h4>
+        <ul class="hours-list">
+          <li><span>MONDAY:</span> Closed</li>
+          <li><span>TUE - FRI:</span> 10 am - 9 pm</li>
+          <li><span>SATURDAY:</span> 10 am - 11 pm</li>
+          <li><span>SUNDAY:</span> 10 am - 12 pm</li>
+        </ul>
+      </div>
+
+      <!-- LATEST TWEETS -->
+      <div class="footer-col">
+        <h4>Latest Tweets</h4>
+        <div class="tweet">
+          <i class="fa-brands fa-twitter"></i>
+          <p>
+            Sed ventis nisl a au at incidnt ctus volutpat.
+            <a href="#">https://twitter.com</a>
+            <br><span>2 Hours ago</span>
+          </p>
+        </div>
+        <div class="tweet">
+          <i class="fa-brands fa-twitter"></i>
+          <p>
+            Sed ventis nisl a au at incidnt ctus volutpat.
+            <a href="#">https://twitter.com</a>
+            <br><span>5 Hours ago</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- INSTAGRAM -->
+      <div class="footer-col">
+        <h4>Instagram</h4>
+        <div class="insta-grid">
+  <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="food">
+  <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" alt="food">
+  <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="food">
+  <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="food">
+  <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="food">
+  <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="food">
+</div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    Copyright 2022 © Food Lover Restaurant
+  </div>
+</footer>
+
+</body>
+</html>
+
